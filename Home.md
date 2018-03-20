@@ -12,4 +12,8 @@ las cuales tienen una PU (PERSISTENCE UNIT) llamada "reservasPU"
 
 El modelo aplicado al desarollo de la aplicacion es el MODELO VISTA CONTROLADOR.
 
+Link para acceder al flujo de navegación 
+
+https://balsamiq.cloud/s1hxoqq/pxt32g1/r2278
+
 
